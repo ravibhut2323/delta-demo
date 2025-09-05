@@ -1,2 +1,2 @@
 # delta-demo
-This is Git-GitHub demo repo.
+This is my Git-GitHub demo repo.
